@@ -1,0 +1,170 @@
+bls_row,occupation,occupation_group,row_type,reliable_sample,median_men_2023,median_men_2024,median_men_2025,median_women_2023,median_women_2024,median_women_2025,gap_pct_2023,gap_pct_2024,gap_pct_2025,gap_change_pts_2023_2025
+0,"Total, full-time wage and salary workers",All,All workers,Yes,1202.0,1261.0,1326.0,1005.0,1043.0,1089.0,16.4,17.3,17.9,1.5
+3,Management occupations,Management,Occupation group,Yes,1900.0,1955.0,2000.0,1483.0,1551.0,1602.0,21.9,20.7,19.9,-2.0
+4,Chief executives,Management,Occupation,Yes,2983.0,3115.0,3098.0,2520.0,2711.0,2325.0,15.5,13.0,25.0,9.4
+5,General and operations managers,Management,Occupation,Yes,1689.0,1826.0,1846.0,1347.0,1362.0,1558.0,20.2,25.4,15.6,-4.6
+8,Marketing managers,Management,Occupation,Yes,1911.0,1922.0,2285.0,1746.0,1846.0,1749.0,8.6,4.0,23.5,14.8
+9,Sales managers,Management,Occupation,Yes,2297.0,2475.0,2085.0,1688.0,1753.0,1907.0,26.5,29.2,8.5,-18.0
+13,Computer and information systems managers,Management,Occupation,Yes,2313.0,2522.0,2691.0,2192.0,2110.0,2305.0,5.2,16.3,14.3,9.1
+14,Financial managers,Management,Occupation,Yes,2100.0,2320.0,2023.0,1497.0,1560.0,1665.0,28.7,32.8,17.7,-11.0
+16,Human resources managers,Management,Occupation,No,1891.0,2284.0,2288.0,1706.0,1803.0,1742.0,9.8,21.1,23.9,14.1
+18,Industrial production managers,Management,Occupation,No,1884.0,1925.0,1910.0,,1728.0,1890.0,,10.2,1.0,
+19,Purchasing managers,Management,Occupation,Yes,1879.0,1983.0,1869.0,1585.0,1598.0,1662.0,15.6,19.4,11.1,-4.6
+20,"Transportation, storage, and distribution managers",Management,Occupation,No,1318.0,1320.0,1292.0,1219.0,1232.0,1508.0,7.5,6.7,-16.7,-24.2
+22,Construction managers,Management,Occupation,No,1747.0,1767.0,1893.0,1431.0,1744.0,1383.0,18.1,1.3,26.9,8.9
+23,Education and childcare administrators,Management,Occupation,Yes,1870.0,1857.0,1924.0,1469.0,1558.0,1619.0,21.4,16.1,15.9,-5.6
+25,Food service managers,Management,Occupation,Yes,1121.0,1155.0,1250.0,924.0,942.0,910.0,17.6,18.4,27.2,9.6
+29,Medical and health services managers,Management,Occupation,Yes,1914.0,2095.0,1992.0,1540.0,1559.0,1539.0,19.5,25.6,22.7,3.2
+32,"Property, real estate, and community association managers",Management,Occupation,Yes,1521.0,1355.0,1537.0,1143.0,1118.0,1212.0,24.9,17.5,21.1,-3.7
+33,Social and community service managers,Management,Occupation,Yes,1501.0,1686.0,1663.0,1341.0,1328.0,1396.0,10.7,21.2,16.1,5.4
+36,"Managers, all other",Management,Occupation,Yes,1887.0,1990.0,2089.0,1536.0,1563.0,1702.0,18.6,21.5,18.5,-0.1
+37,Business and financial operations occupations,Business & financial,Occupation group,Yes,1674.0,1804.0,1828.0,1406.0,1469.0,1507.0,16.0,18.6,17.6,1.6
+40,"Wholesale and retail buyers, except farm products",Business & financial,Occupation,No,1270.0,1465.0,1316.0,1029.0,880.0,981.0,19.0,39.9,25.5,6.5
+41,"Purchasing agents, except wholesale, retail, and farm products",Business & financial,Occupation,Yes,1514.0,1538.0,1380.0,1216.0,1322.0,1440.0,19.7,14.0,-4.3,-24.0
+42,"Claims adjusters, appraisers, examiners, and investigators",Business & financial,Occupation,Yes,1468.0,1583.0,1476.0,1306.0,1231.0,1223.0,11.0,22.2,17.1,6.1
+43,Compliance officers,Business & financial,Occupation,Yes,1597.0,1990.0,1551.0,1377.0,1402.0,1495.0,13.8,29.5,3.6,-10.2
+45,Human resources workers,Business & financial,Occupation,Yes,1367.0,1520.0,1763.0,1259.0,1424.0,1425.0,7.9,6.3,19.2,11.3
+47,Training and development specialists,Business & financial,Occupation,No,1648.0,1466.0,1406.0,1222.0,1337.0,1459.0,25.8,8.8,-3.8,-29.6
+48,Logisticians,Business & financial,Occupation,No,1207.0,1352.0,1404.0,994.0,1003.0,1190.0,17.6,25.8,15.2,-2.4
+49,Project management specialists,Business & financial,Occupation,Yes,1919.0,1889.0,2099.0,1661.0,1803.0,1977.0,13.4,4.6,5.8,-7.6
+50,Management analysts,Business & financial,Occupation,Yes,1993.0,2006.0,1918.0,1817.0,1894.0,1689.0,8.8,5.6,11.9,3.1
+53,Market research analysts and marketing specialists,Business & financial,Occupation,Yes,1771.0,1881.0,1978.0,1552.0,1613.0,1690.0,12.4,14.2,14.6,2.2
+54,"Business operations specialists, all other",Business & financial,Occupation,Yes,1737.0,1619.0,1603.0,1224.0,1243.0,1257.0,29.5,23.2,21.6,-7.9
+55,Accountants and auditors,Business & financial,Occupation,Yes,1644.0,1853.0,1941.0,1504.0,1517.0,1576.0,8.5,18.1,18.8,10.3
+59,Financial and investment analysts,Business & financial,Occupation,Yes,1760.0,1985.0,2093.0,1643.0,1734.0,1780.0,6.6,12.6,15.0,8.3
+60,Personal financial advisors,Business & financial,Occupation,Yes,2082.0,2309.0,2122.0,1552.0,1462.0,1451.0,25.5,36.7,31.6,6.2
+61,Insurance underwriters,Business & financial,Occupation,No,,,1885.0,1224.0,1289.0,1485.0,,,21.2,
+63,Credit counselors and loan officers,Business & financial,Occupation,Yes,1457.0,1988.0,1750.0,1294.0,1071.0,1108.0,11.2,46.1,36.7,25.5
+66,Other financial specialists,Business & financial,Occupation,No,2386.0,1996.0,1536.0,1233.0,1352.0,1493.0,48.3,32.3,2.8,-45.5
+68,Computer and mathematical occupations,Computer & math,Occupation group,Yes,1976.0,2043.0,2138.0,1628.0,1640.0,1828.0,17.6,19.7,14.5,-3.1
+70,Computer systems analysts,Computer & math,Occupation,Yes,1894.0,1894.0,1947.0,1487.0,1518.0,1658.0,21.5,19.9,14.8,-6.6
+72,Computer programmers,Computer & math,Occupation,No,1906.0,1884.0,2131.0,1760.0,1454.0,1406.0,7.7,22.8,34.0,26.4
+73,Software developers,Computer & math,Occupation,Yes,2296.0,2495.0,2523.0,2020.0,2238.0,2383.0,12.0,10.3,5.5,-6.5
+77,Computer support specialists,Computer & math,Occupation,Yes,1478.0,1595.0,1452.0,1348.0,1214.0,1348.0,8.8,23.9,7.2,-1.6
+81,"Computer occupations, all other",Computer & math,Occupation,Yes,1631.0,1745.0,1791.0,1430.0,1362.0,1507.0,12.3,21.9,15.9,3.5
+84,Operations research analysts,Computer & math,Occupation,No,2208.0,1870.0,1819.0,1665.0,1481.0,1573.0,24.6,20.8,13.5,-11.1
+86,Other mathematical science occupations,Computer & math,Occupation,Yes,1668.0,1907.0,2279.0,1474.0,1564.0,1844.0,11.6,18.0,19.1,7.5
+87,Architecture and engineering occupations,Architecture & engineering,Occupation group,Yes,1864.0,1896.0,2007.0,1635.0,1616.0,1649.0,12.3,14.8,17.8,5.6
+88,"Architects, except landscape and naval",Architecture & engineering,Occupation,No,1893.0,2136.0,2367.0,1691.0,,1521.0,10.7,,35.7,25.1
+95,Civil engineers,Architecture & engineering,Occupation,No,1839.0,1899.0,2094.0,1465.0,1552.0,1706.0,20.3,18.3,18.5,-1.8
+99,"Industrial engineers, including health and safety",Architecture & engineering,Occupation,No,1766.0,1921.0,2001.0,1682.0,1652.0,1613.0,4.8,14.0,19.4,14.6
+102,Mechanical engineers,Architecture & engineering,Occupation,No,1901.0,2085.0,2091.0,,,1915.0,,,8.4,
+106,"Engineers, all other",Architecture & engineering,Occupation,No,1953.0,2007.0,2190.0,1904.0,1773.0,2079.0,2.5,11.7,5.1,2.6
+110,"Other engineering technologists and technicians, except drafters",Architecture & engineering,Occupation,No,1287.0,1322.0,1368.0,982.0,1077.0,1027.0,23.7,18.5,24.9,1.2
+112,"Life, physical, and social science occupations","Life, physical & social science",Occupation group,Yes,1658.0,1755.0,1731.0,1445.0,1518.0,1405.0,12.8,13.5,18.8,6.0
+116,Medical scientists,"Life, physical & social science",Occupation,No,2290.0,1977.0,,1537.0,1881.0,1875.0,32.9,4.9,,
+123,"Physical scientists, all other","Life, physical & social science",Occupation,Yes,1742.0,1914.0,1977.0,1649.0,1729.0,1566.0,5.3,9.7,20.8,15.5
+138,"Other life, physical, and social science technicians","Life, physical & social science",Occupation,No,1430.0,1285.0,1440.0,1275.0,1133.0,1147.0,10.8,11.8,20.3,9.5
+140,Community and social service occupations,Community & social service,Occupation group,Yes,1157.0,1186.0,1356.0,1144.0,1155.0,1225.0,1.1,2.6,9.7,8.5
+142,"Educational, guidance, and career counselors and advisors",Community & social service,Occupation,No,1227.0,1157.0,1160.0,1158.0,1225.0,1396.0,5.6,-5.9,-20.3,-26.0
+146,"Counselors, all other",Community & social service,Occupation,No,1248.0,1483.0,1073.0,1011.0,1033.0,1155.0,19.0,30.3,-7.6,-26.6
+150,"Social workers, all other",Community & social service,Occupation,No,1253.0,1235.0,1536.0,1228.0,1225.0,1255.0,2.0,0.8,18.3,16.3
+152,Social and human service assistants,Community & social service,Occupation,No,967.0,1056.0,,962.0,1024.0,992.0,0.5,3.0,,
+154,Clergy,Community & social service,Occupation,No,1074.0,1159.0,1379.0,,1140.0,1267.0,,1.6,8.1,
+157,Legal occupations,Legal,Occupation group,Yes,2301.0,2475.0,2687.0,1543.0,1580.0,1592.0,32.9,36.2,40.8,7.8
+158,Lawyers,Legal,Occupation,Yes,2505.0,2857.0,2890.0,2330.0,2296.0,2321.0,7.0,19.6,19.7,12.7
+161,Paralegals and legal assistants,Legal,Occupation,No,1425.0,1409.0,1896.0,1125.0,1156.0,1166.0,21.1,18.0,38.5,17.4
+164,"Education, training, and library occupations",Education & library,Occupation group,Yes,1376.0,1414.0,1467.0,1134.0,1146.0,1172.0,17.6,19.0,20.1,2.5
+165,Postsecondary teachers,Education & library,Occupation,Yes,1852.0,1898.0,1967.0,1565.0,1680.0,1739.0,15.5,11.5,11.6,-3.9
+167,Elementary and middle school teachers,Education & library,Occupation,Yes,1370.0,1384.0,1386.0,1220.0,1226.0,1259.0,10.9,11.4,9.2,-1.8
+168,Secondary school teachers,Education & library,Occupation,Yes,1347.0,1415.0,1504.0,1213.0,1346.0,1405.0,9.9,4.9,6.6,-3.4
+169,Special education teachers,Education & library,Occupation,No,,,1429.0,1156.0,1183.0,1261.0,,,11.8,
+171,Other teachers and instructors,Education & library,Occupation,Yes,1242.0,1299.0,1401.0,1124.0,1040.0,1117.0,9.5,19.9,20.3,10.8
+175,Teaching assistants,Education & library,Occupation,Yes,772.0,880.0,879.0,685.0,716.0,745.0,11.3,18.6,15.2,4.0
+177,"Arts, design, entertainment, sports, and media occupations","Arts, design, media & sports",Occupation group,Yes,1381.0,1516.0,1501.0,1271.0,1302.0,1348.0,8.0,14.1,10.2,2.2
+182,Graphic designers,"Arts, design, media & sports",Occupation,No,1294.0,1430.0,1253.0,1221.0,1224.0,1166.0,5.6,14.4,6.9,1.3
+185,Other designers,"Arts, design, media & sports",Occupation,No,1495.0,1825.0,1632.0,1408.0,1367.0,1429.0,5.8,25.1,12.4,6.6
+187,Producers and directors,"Arts, design, media & sports",Occupation,No,1312.0,1483.0,1773.0,1609.0,1898.0,1802.0,-22.6,-28.0,-1.6,21.0
+189,Coaches and scouts,"Arts, design, media & sports",Occupation,No,1336.0,1216.0,1280.0,,,1128.0,,,11.9,
+209,Healthcare practitioners and technical occupations,Healthcare practitioners,Occupation group,Yes,1682.0,1773.0,1840.0,1341.0,1400.0,1464.0,20.3,21.0,20.4,0.2
+214,Pharmacists,Healthcare practitioners,Occupation,Yes,2238.0,2582.0,2520.0,2180.0,2320.0,2471.0,2.6,10.1,1.9,-0.6
+217,Other physicians,Healthcare practitioners,Occupation,Yes,2920.0,3506.0,3133.0,2907.0,3167.0,2915.0,0.4,9.7,7.0,6.5
+223,Physical therapists,Healthcare practitioners,Occupation,No,1715.0,1732.0,1828.0,1526.0,1535.0,1710.0,11.0,11.4,6.5,-4.6
+231,Registered nurses,Healthcare practitioners,Occupation,Yes,1657.0,1761.0,1900.0,1409.0,1476.0,1517.0,15.0,16.2,20.2,5.2
+237,Clinical laboratory technologists and technicians,Healthcare practitioners,Occupation,No,1172.0,1363.0,1438.0,1089.0,1155.0,1183.0,7.1,15.3,17.7,10.7
+241,Radiologic technologists and technicians,Healthcare practitioners,Occupation,No,1483.0,1465.0,1478.0,1321.0,1228.0,1221.0,10.9,16.2,17.4,6.5
+244,Emergency medical technicians,Healthcare practitioners,Occupation,No,1170.0,1021.0,1016.0,,868.0,,,15.0,,
+246,Pharmacy technicians,Healthcare practitioners,Occupation,No,992.0,885.0,1030.0,886.0,889.0,909.0,10.7,-0.5,11.7,1.1
+251,Licensed practical and licensed vocational nurses,Healthcare practitioners,Occupation,No,1018.0,1150.0,,984.0,1010.0,1085.0,3.3,12.2,,
+257,Healthcare support occupations,Healthcare support,Occupation group,Yes,794.0,841.0,833.0,704.0,741.0,779.0,11.3,11.9,6.5,-4.9
+258,Home health aides,Healthcare support,Occupation,No,709.0,765.0,,625.0,696.0,752.0,11.8,9.0,,
+259,Personal care aides,Healthcare support,Occupation,Yes,751.0,739.0,767.0,668.0,707.0,743.0,11.1,4.3,3.1,-7.9
+260,Nursing assistants,Healthcare support,Occupation,No,765.0,850.0,792.0,695.0,743.0,760.0,9.2,12.6,4.0,-5.1
+266,Medical assistants,Healthcare support,Occupation,No,904.0,,1073.0,738.0,779.0,841.0,18.4,,21.6,3.3
+271,Other healthcare support workers,Healthcare support,Occupation,No,919.0,1037.0,1010.0,790.0,822.0,871.0,14.0,20.7,13.8,-0.3
+272,Protective service occupations,Protective service,Occupation group,Yes,1190.0,1187.0,1282.0,884.0,906.0,966.0,25.7,23.7,24.6,-1.1
+281,Correctional officers and jailers,Protective service,Occupation,No,1133.0,1048.0,1269.0,914.0,897.0,993.0,19.3,14.4,21.7,2.4
+282,Detectives and criminal investigators,Protective service,Occupation,No,1833.0,1879.0,1912.0,,,1331.0,,,30.4,
+285,Police officers,Protective service,Occupation,No,1363.0,1494.0,1534.0,1034.0,1221.0,1174.0,24.1,18.3,23.5,-0.7
+287,Private detectives and investigators,Protective service,Occupation,No,1481.0,1308.0,1820.0,,1305.0,1157.0,,0.2,36.4,
+288,Security guards and gambling surveillance officers,Protective service,Occupation,Yes,811.0,792.0,843.0,717.0,718.0,787.0,11.6,9.3,6.6,-4.9
+293,Food preparation and serving related occupations,Food preparation & serving,Occupation group,Yes,700.0,717.0,749.0,618.0,653.0,664.0,11.7,8.9,11.3,-0.4
+294,Chefs and head cooks,Food preparation & serving,Occupation,No,854.0,909.0,964.0,690.0,784.0,920.0,19.2,13.8,4.6,-14.6
+295,First-line supervisors of food preparation and serving workers,Food preparation & serving,Occupation,Yes,819.0,893.0,863.0,677.0,803.0,740.0,17.3,10.1,14.3,-3.1
+296,Cooks,Food preparation & serving,Occupation,Yes,682.0,694.0,707.0,608.0,617.0,660.0,10.9,11.1,6.6,-4.2
+297,Food preparation workers,Food preparation & serving,Occupation,Yes,645.0,662.0,660.0,600.0,638.0,647.0,7.0,3.6,2.0,-5.0
+298,Bartenders,Food preparation & serving,Occupation,No,768.0,829.0,1197.0,745.0,719.0,841.0,3.0,13.3,29.7,26.7
+299,Fast food and counter workers,Food preparation & serving,Occupation,No,639.0,676.0,617.0,595.0,613.0,608.0,6.9,9.3,1.5,-5.4
+300,Waiters and waitresses,Food preparation & serving,Occupation,Yes,684.0,698.0,752.0,617.0,642.0,633.0,9.8,8.0,15.8,6.0
+301,"Food servers, nonrestaurant",Food preparation & serving,Occupation,No,,823.0,,642.0,635.0,678.0,,22.8,,
+302,Dining room and cafeteria attendants and bartender helpers,Food preparation & serving,Occupation,No,607.0,722.0,712.0,588.0,615.0,,3.1,14.8,,
+306,Building and grounds cleaning and maintenance occupations,Building & grounds cleaning,Occupation group,Yes,749.0,780.0,821.0,621.0,674.0,685.0,17.1,13.6,16.6,-0.5
+307,First-line supervisors of housekeeping and janitorial workers,Building & grounds cleaning,Occupation,No,1050.0,1117.0,1014.0,699.0,837.0,879.0,33.4,25.1,13.3,-20.1
+309,Janitors and building cleaners,Building & grounds cleaning,Occupation,Yes,745.0,779.0,821.0,626.0,651.0,666.0,16.0,16.4,18.9,2.9
+310,Maids and housekeeping cleaners,Building & grounds cleaning,Occupation,Yes,686.0,710.0,789.0,611.0,674.0,671.0,10.9,5.1,15.0,4.0
+312,Landscaping and groundskeeping workers,Building & grounds cleaning,Occupation,No,709.0,718.0,785.0,,,761.0,,,3.1,
+315,Personal care and service occupations,Personal care & service,Occupation group,Yes,779.0,880.0,858.0,706.0,725.0,734.0,9.4,17.6,14.5,5.1
+333,Recreation workers,Personal care & service,Occupation,No,801.0,,,716.0,712.0,752.0,10.6,,,
+337,Sales and related occupations,Sales,Occupation group,Yes,1196.0,1264.0,1258.0,830.0,880.0,906.0,30.6,30.4,28.0,-2.6
+338,First-line supervisors of retail sales workers,Sales,Occupation,Yes,1094.0,1152.0,1197.0,904.0,903.0,927.0,17.4,21.6,22.6,5.2
+339,First-line supervisors of non-retail sales workers,Sales,Occupation,Yes,1464.0,1562.0,1497.0,1151.0,1117.0,1265.0,21.4,28.5,15.5,-5.9
+340,Cashiers,Sales,Occupation,Yes,616.0,684.0,694.0,602.0,616.0,617.0,2.3,9.9,11.1,8.8
+343,Retail salespersons,Sales,Occupation,Yes,988.0,988.0,1050.0,710.0,765.0,741.0,28.1,22.6,29.4,1.3
+344,Advertising sales agents,Sales,Occupation,No,1728.0,2099.0,1428.0,1398.0,1636.0,,19.1,22.1,,
+345,Insurance sales agents,Sales,Occupation,Yes,1310.0,1414.0,1435.0,927.0,966.0,1087.0,29.2,31.7,24.3,-5.0
+346,"Securities, commodities, and financial services sales agents",Sales,Occupation,No,2412.0,2305.0,2382.0,1654.0,1225.0,,31.4,46.9,,
+348,"Sales representatives of services, except advertising, insurance, financial services, and travel",Sales,Occupation,Yes,1451.0,1543.0,1641.0,1137.0,1159.0,1263.0,21.6,24.9,23.0,1.4
+349,"Sales representatives, wholesale and manufacturing",Sales,Occupation,Yes,1535.0,1652.0,1532.0,1215.0,1201.0,1272.0,20.8,27.3,17.0,-3.9
+351,Real estate brokers and sales agents,Sales,Occupation,Yes,1444.0,1743.0,1460.0,1215.0,1147.0,1180.0,15.9,34.2,19.2,3.3
+355,"Sales and related workers, all other",Sales,Occupation,Yes,1019.0,1139.0,1248.0,807.0,934.0,1085.0,20.8,18.0,13.1,-7.7
+356,Office and administrative support occupations,Office & admin support,Occupation group,Yes,983.0,1054.0,1113.0,864.0,898.0,945.0,12.1,14.8,15.1,3.0
+357,First-line supervisors of office and administrative support workers,Office & admin support,Occupation,Yes,1209.0,1358.0,1368.0,1075.0,1089.0,1114.0,11.1,19.8,18.6,7.5
+363,"Bookkeeping, accounting, and auditing clerks",Office & admin support,Occupation,Yes,1100.0,1154.0,1196.0,922.0,936.0,1011.0,16.2,18.9,15.5,-0.7
+368,"Financial clerks, all other",Office & admin support,Occupation,No,1335.0,,1629.0,1009.0,982.0,1235.0,24.4,,24.2,-0.2
+373,Customer service representatives,Office & admin support,Occupation,Yes,918.0,936.0,1053.0,799.0,836.0,903.0,13.0,10.7,14.2,1.3
+383,Receptionists and information clerks,Office & admin support,Occupation,No,770.0,900.0,843.0,749.0,756.0,817.0,2.7,16.0,3.1,0.4
+387,Couriers and messengers,Office & admin support,Occupation,Yes,885.0,931.0,871.0,711.0,775.0,822.0,19.7,16.8,5.6,-14.0
+389,"Dispatchers, except police, fire, and ambulance",Office & admin support,Occupation,No,1128.0,1026.0,1101.0,852.0,926.0,996.0,24.5,9.7,9.5,-14.9
+392,Postal service mail carriers,Office & admin support,Occupation,No,1194.0,1241.0,1326.0,1015.0,1164.0,1148.0,15.0,6.2,13.4,-1.6
+394,"Production, planning, and expediting clerks",Office & admin support,Occupation,No,1335.0,1386.0,1460.0,1333.0,1164.0,1124.0,0.1,16.0,23.0,22.9
+395,"Shipping, receiving, and inventory clerks",Office & admin support,Occupation,Yes,827.0,888.0,909.0,789.0,788.0,799.0,4.6,11.3,12.1,7.5
+400,"Secretaries and administrative assistants, except legal, medical, and executive",Office & admin support,Occupation,No,1101.0,1090.0,1298.0,882.0,918.0,940.0,19.9,15.8,27.6,7.7
+401,Data entry keyers,Office & admin support,Occupation,No,819.0,,910.0,809.0,886.0,884.0,1.2,,2.9,1.6
+404,Insurance claims and policy processing clerks,Office & admin support,Occupation,No,1062.0,986.0,1016.0,896.0,882.0,883.0,15.6,10.5,13.1,-2.5
+406,"Office clerks, general",Office & admin support,Occupation,Yes,867.0,1003.0,1186.0,824.0,847.0,924.0,5.0,15.6,22.1,17.1
+410,"Office and administrative support workers, all other",Office & admin support,Occupation,Yes,1038.0,1072.0,1151.0,988.0,999.0,1059.0,4.8,6.8,8.0,3.2
+412,"Farming, fishing, and forestry occupations","Farming, fishing & forestry",Occupation group,Yes,728.0,733.0,781.0,614.0,684.0,656.0,15.7,6.7,16.0,0.3
+417,Miscellaneous agricultural workers,"Farming, fishing & forestry",Occupation,Yes,704.0,716.0,776.0,598.0,678.0,633.0,15.1,5.3,18.4,3.4
+421,Construction and extraction occupations,Construction & extraction,Occupation group,Yes,991.0,1022.0,1105.0,795.0,853.0,977.0,19.8,16.5,11.6,-8.2
+428,Construction laborers,Construction & extraction,Occupation,No,870.0,902.0,946.0,711.0,,887.0,18.3,,6.2,-12.0
+459,"Installation, maintenance, and repair occupations","Installation, maintenance & repair",Occupation group,Yes,1104.0,1163.0,1185.0,875.0,922.0,1091.0,20.7,20.7,7.9,-12.8
+497,Production occupations,Production,Occupation group,Yes,966.0,989.0,1034.0,742.0,767.0,795.0,23.2,22.4,23.1,-0.1
+498,First-line supervisors of production and operating workers,Production,Occupation,Yes,1263.0,1335.0,1408.0,914.0,982.0,986.0,27.6,26.4,30.0,2.3
+500,"Electrical, electronics, and electromechanical assemblers",Production,Occupation,No,887.0,912.0,916.0,782.0,808.0,,11.8,11.4,,
+503,Other assemblers and fabricators,Production,Occupation,Yes,852.0,928.0,943.0,758.0,767.0,830.0,11.0,17.3,12.0,1.0
+504,Bakers,Production,Occupation,No,726.0,767.0,828.0,656.0,669.0,705.0,9.6,12.8,14.9,5.2
+505,"Butchers and other meat, poultry, and fish processing workers",Production,Occupation,No,818.0,862.0,808.0,696.0,,,14.9,,,
+521,Other metal workers and plastic workers,Production,Occupation,No,906.0,913.0,1009.0,684.0,724.0,,24.5,20.7,,
+547,"Inspectors, testers, sorters, samplers, and weighers",Production,Occupation,Yes,1010.0,1034.0,1090.0,809.0,831.0,955.0,19.9,19.6,12.4,-7.5
+550,Packaging and filling machine operators and tenders,Production,Occupation,Yes,752.0,782.0,902.0,698.0,703.0,690.0,7.2,10.1,23.5,16.3
+560,Other production workers,Production,Occupation,Yes,893.0,921.0,967.0,771.0,763.0,787.0,13.7,17.2,18.6,5.0
+561,Transportation and material moving occupations,Transportation & material moving,Occupation group,Yes,897.0,910.0,940.0,694.0,723.0,754.0,22.6,20.5,19.8,-2.8
+562,Supervisors of transportation and material moving workers,Transportation & material moving,Occupation,No,1127.0,1276.0,1277.0,791.0,902.0,916.0,29.8,29.3,28.3,-1.5
+567,"Bus drivers, school",Transportation & material moving,Occupation,No,,,958.0,650.0,799.0,871.0,,,9.1,
+568,"Bus drivers, transit and intercity",Transportation & material moving,Occupation,No,979.0,1001.0,1048.0,811.0,821.0,856.0,17.2,18.0,18.3,1.2
+569,Driver/sales workers and truck drivers,Transportation & material moving,Occupation,Yes,1016.0,1062.0,1076.0,734.0,771.0,795.0,27.8,27.4,26.1,-1.6
+586,Industrial truck and tractor operators,Transportation & material moving,Occupation,No,812.0,863.0,901.0,786.0,799.0,,3.2,7.4,,
+587,Cleaners of vehicles and equipment,Transportation & material moving,Occupation,No,704.0,760.0,766.0,605.0,,702.0,14.1,,8.4,-5.7
+588,"Laborers and freight, stock, and material movers, hand",Transportation & material moving,Occupation,Yes,801.0,821.0,854.0,685.0,706.0,732.0,14.5,14.0,14.3,-0.2
+590,"Packers and packagers, hand",Transportation & material moving,Occupation,Yes,732.0,721.0,707.0,667.0,687.0,724.0,8.9,4.7,-2.4,-11.3
+591,Stockers and order fillers,Transportation & material moving,Occupation,Yes,730.0,726.0,760.0,667.0,704.0,716.0,8.6,3.0,5.8,-2.8

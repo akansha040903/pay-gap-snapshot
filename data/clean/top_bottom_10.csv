@@ -1,0 +1,21 @@
+occupation,occupation_group,row_type,reliable_sample,median_men_2023,median_men_2024,median_men_2025,median_women_2023,median_women_2024,median_women_2025,gap_pct_2023,gap_pct_2024,gap_pct_2025,gap_change_pts_2023_2025,list
+Credit counselors and loan officers,Business & financial,Occupation,Yes,1457.0,1988.0,1750.0,1294.0,1071.0,1108.0,11.2,46.1,36.7,25.5,10 largest gaps
+Personal financial advisors,Business & financial,Occupation,Yes,2082.0,2309.0,2122.0,1552.0,1462.0,1451.0,25.5,36.7,31.6,6.2,10 largest gaps
+First-line supervisors of production and operating workers,Production,Occupation,Yes,1263.0,1335.0,1408.0,914.0,982.0,986.0,27.6,26.4,30.0,2.3,10 largest gaps
+Retail salespersons,Sales,Occupation,Yes,988.0,988.0,1050.0,710.0,765.0,741.0,28.1,22.6,29.4,1.3,10 largest gaps
+Food service managers,Management,Occupation,Yes,1121.0,1155.0,1250.0,924.0,942.0,910.0,17.6,18.4,27.2,9.6,10 largest gaps
+Driver/sales workers and truck drivers,Transportation & material moving,Occupation,Yes,1016.0,1062.0,1076.0,734.0,771.0,795.0,27.8,27.4,26.1,-1.6,10 largest gaps
+Chief executives,Management,Occupation,Yes,2983.0,3115.0,3098.0,2520.0,2711.0,2325.0,15.5,13.0,25.0,9.4,10 largest gaps
+Insurance sales agents,Sales,Occupation,Yes,1310.0,1414.0,1435.0,927.0,966.0,1087.0,29.2,31.7,24.3,-5.0,10 largest gaps
+Packaging and filling machine operators and tenders,Production,Occupation,Yes,752.0,782.0,902.0,698.0,703.0,690.0,7.2,10.1,23.5,16.3,10 largest gaps
+Marketing managers,Management,Occupation,Yes,1911.0,1922.0,2285.0,1746.0,1846.0,1749.0,8.6,4.0,23.5,14.8,10 largest gaps
+"Purchasing agents, except wholesale, retail, and farm products",Business & financial,Occupation,Yes,1514.0,1538.0,1380.0,1216.0,1322.0,1440.0,19.7,14.0,-4.3,-24.0,10 smallest gaps
+"Packers and packagers, hand",Transportation & material moving,Occupation,Yes,732.0,721.0,707.0,667.0,687.0,724.0,8.9,4.7,-2.4,-11.3,10 smallest gaps
+Pharmacists,Healthcare practitioners,Occupation,Yes,2238.0,2582.0,2520.0,2180.0,2320.0,2471.0,2.6,10.1,1.9,-0.6,10 smallest gaps
+Food preparation workers,Food preparation & serving,Occupation,Yes,645.0,662.0,660.0,600.0,638.0,647.0,7.0,3.6,2.0,-5.0,10 smallest gaps
+Personal care aides,Healthcare support,Occupation,Yes,751.0,739.0,767.0,668.0,707.0,743.0,11.1,4.3,3.1,-7.9,10 smallest gaps
+Compliance officers,Business & financial,Occupation,Yes,1597.0,1990.0,1551.0,1377.0,1402.0,1495.0,13.8,29.5,3.6,-10.2,10 smallest gaps
+Software developers,Computer & math,Occupation,Yes,2296.0,2495.0,2523.0,2020.0,2238.0,2383.0,12.0,10.3,5.5,-6.5,10 smallest gaps
+Couriers and messengers,Office & admin support,Occupation,Yes,885.0,931.0,871.0,711.0,775.0,822.0,19.7,16.8,5.6,-14.0,10 smallest gaps
+Stockers and order fillers,Transportation & material moving,Occupation,Yes,730.0,726.0,760.0,667.0,704.0,716.0,8.6,3.0,5.8,-2.8,10 smallest gaps
+Project management specialists,Business & financial,Occupation,Yes,1919.0,1889.0,2099.0,1661.0,1803.0,1977.0,13.4,4.6,5.8,-7.6,10 smallest gaps

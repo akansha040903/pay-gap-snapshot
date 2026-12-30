@@ -1,0 +1,467 @@
+Occupation,Occupation Group,Row Type,Year,Men Weekly Pay,Women Weekly Pay,Pay Gap,Reliable Sample,Top Bottom List,Trend List
+"Total, full-time wage and salary workers",All,All workers,2023,1202.0,1005.0,16.4,Yes,Not listed,Not listed
+"Total, full-time wage and salary workers",All,All workers,2024,1261.0,1043.0,17.3,Yes,Not listed,Not listed
+"Total, full-time wage and salary workers",All,All workers,2025,1326.0,1089.0,17.9,Yes,Not listed,Not listed
+Management occupations,Management,Occupation group,2023,1900.0,1483.0,21.9,Yes,Not listed,Not listed
+Management occupations,Management,Occupation group,2024,1955.0,1551.0,20.7,Yes,Not listed,Not listed
+Management occupations,Management,Occupation group,2025,2000.0,1602.0,19.9,Yes,Not listed,Not listed
+Chief executives,Management,Occupation,2023,2983.0,2520.0,15.5,Yes,10 largest,Not listed
+Chief executives,Management,Occupation,2024,3115.0,2711.0,13.0,Yes,10 largest,Not listed
+Chief executives,Management,Occupation,2025,3098.0,2325.0,25.0,Yes,10 largest,Not listed
+General and operations managers,Management,Occupation,2023,1689.0,1347.0,20.2,Yes,Not listed,Not listed
+General and operations managers,Management,Occupation,2024,1826.0,1362.0,25.4,Yes,Not listed,Not listed
+General and operations managers,Management,Occupation,2025,1846.0,1558.0,15.6,Yes,Not listed,Not listed
+Marketing managers,Management,Occupation,2023,1911.0,1746.0,8.6,Yes,10 largest,Not listed
+Marketing managers,Management,Occupation,2024,1922.0,1846.0,4.0,Yes,10 largest,Not listed
+Marketing managers,Management,Occupation,2025,2285.0,1749.0,23.5,Yes,10 largest,Not listed
+Sales managers,Management,Occupation,2023,2297.0,1688.0,26.5,Yes,Not listed,Not listed
+Sales managers,Management,Occupation,2024,2475.0,1753.0,29.2,Yes,Not listed,Not listed
+Sales managers,Management,Occupation,2025,2085.0,1907.0,8.5,Yes,Not listed,Not listed
+Computer and information systems managers,Management,Occupation,2023,2313.0,2192.0,5.2,Yes,Not listed,Not listed
+Computer and information systems managers,Management,Occupation,2024,2522.0,2110.0,16.3,Yes,Not listed,Not listed
+Computer and information systems managers,Management,Occupation,2025,2691.0,2305.0,14.3,Yes,Not listed,Not listed
+Financial managers,Management,Occupation,2023,2100.0,1497.0,28.7,Yes,Not listed,Not listed
+Financial managers,Management,Occupation,2024,2320.0,1560.0,32.8,Yes,Not listed,Not listed
+Financial managers,Management,Occupation,2025,2023.0,1665.0,17.7,Yes,Not listed,Not listed
+Human resources managers,Management,Occupation,2023,1891.0,1706.0,9.8,No,Not listed,Not listed
+Human resources managers,Management,Occupation,2024,2284.0,1803.0,21.1,No,Not listed,Not listed
+Human resources managers,Management,Occupation,2025,2288.0,1742.0,23.9,No,Not listed,Not listed
+Industrial production managers,Management,Occupation,2024,1925.0,1728.0,10.2,No,Not listed,Not listed
+Industrial production managers,Management,Occupation,2025,1910.0,1890.0,1.0,No,Not listed,Not listed
+Purchasing managers,Management,Occupation,2023,1879.0,1585.0,15.6,Yes,Not listed,Not listed
+Purchasing managers,Management,Occupation,2024,1983.0,1598.0,19.4,Yes,Not listed,Not listed
+Purchasing managers,Management,Occupation,2025,1869.0,1662.0,11.1,Yes,Not listed,Not listed
+"Transportation, storage, and distribution managers",Management,Occupation,2023,1318.0,1219.0,7.5,No,Not listed,Not listed
+"Transportation, storage, and distribution managers",Management,Occupation,2024,1320.0,1232.0,6.7,No,Not listed,Not listed
+"Transportation, storage, and distribution managers",Management,Occupation,2025,1292.0,1508.0,-16.7,No,Not listed,Not listed
+Construction managers,Management,Occupation,2023,1747.0,1431.0,18.1,No,Not listed,Not listed
+Construction managers,Management,Occupation,2024,1767.0,1744.0,1.3,No,Not listed,Not listed
+Construction managers,Management,Occupation,2025,1893.0,1383.0,26.9,No,Not listed,Not listed
+Education and childcare administrators,Management,Occupation,2023,1870.0,1469.0,21.4,Yes,Not listed,Not listed
+Education and childcare administrators,Management,Occupation,2024,1857.0,1558.0,16.1,Yes,Not listed,Not listed
+Education and childcare administrators,Management,Occupation,2025,1924.0,1619.0,15.9,Yes,Not listed,Not listed
+Food service managers,Management,Occupation,2023,1121.0,924.0,17.6,Yes,10 largest,Not listed
+Food service managers,Management,Occupation,2024,1155.0,942.0,18.4,Yes,10 largest,Not listed
+Food service managers,Management,Occupation,2025,1250.0,910.0,27.2,Yes,10 largest,Not listed
+Medical and health services managers,Management,Occupation,2023,1914.0,1540.0,19.5,Yes,Not listed,Not listed
+Medical and health services managers,Management,Occupation,2024,2095.0,1559.0,25.6,Yes,Not listed,Not listed
+Medical and health services managers,Management,Occupation,2025,1992.0,1539.0,22.7,Yes,Not listed,Not listed
+"Property, real estate, and community association managers",Management,Occupation,2023,1521.0,1143.0,24.9,Yes,Not listed,Not listed
+"Property, real estate, and community association managers",Management,Occupation,2024,1355.0,1118.0,17.5,Yes,Not listed,Not listed
+"Property, real estate, and community association managers",Management,Occupation,2025,1537.0,1212.0,21.1,Yes,Not listed,Not listed
+Social and community service managers,Management,Occupation,2023,1501.0,1341.0,10.7,Yes,Not listed,Not listed
+Social and community service managers,Management,Occupation,2024,1686.0,1328.0,21.2,Yes,Not listed,Not listed
+Social and community service managers,Management,Occupation,2025,1663.0,1396.0,16.1,Yes,Not listed,Not listed
+"Managers, all other",Management,Occupation,2023,1887.0,1536.0,18.6,Yes,Not listed,Not listed
+"Managers, all other",Management,Occupation,2024,1990.0,1563.0,21.5,Yes,Not listed,Not listed
+"Managers, all other",Management,Occupation,2025,2089.0,1702.0,18.5,Yes,Not listed,Not listed
+Business and financial operations occupations,Business & financial,Occupation group,2023,1674.0,1406.0,16.0,Yes,Not listed,Not listed
+Business and financial operations occupations,Business & financial,Occupation group,2024,1804.0,1469.0,18.6,Yes,Not listed,Not listed
+Business and financial operations occupations,Business & financial,Occupation group,2025,1828.0,1507.0,17.6,Yes,Not listed,Not listed
+"Wholesale and retail buyers, except farm products",Business & financial,Occupation,2023,1270.0,1029.0,19.0,No,Not listed,Not listed
+"Wholesale and retail buyers, except farm products",Business & financial,Occupation,2024,1465.0,880.0,39.9,No,Not listed,Not listed
+"Wholesale and retail buyers, except farm products",Business & financial,Occupation,2025,1316.0,981.0,25.5,No,Not listed,Not listed
+Purchasing agents,Business & financial,Occupation,2023,1514.0,1216.0,19.7,Yes,10 smallest,Not listed
+Purchasing agents,Business & financial,Occupation,2024,1538.0,1322.0,14.0,Yes,10 smallest,Not listed
+Purchasing agents,Business & financial,Occupation,2025,1380.0,1440.0,-4.3,Yes,10 smallest,Not listed
+"Claims adjusters, appraisers, examiners, and investigators",Business & financial,Occupation,2023,1468.0,1306.0,11.0,Yes,Not listed,Not listed
+"Claims adjusters, appraisers, examiners, and investigators",Business & financial,Occupation,2024,1583.0,1231.0,22.2,Yes,Not listed,Not listed
+"Claims adjusters, appraisers, examiners, and investigators",Business & financial,Occupation,2025,1476.0,1223.0,17.1,Yes,Not listed,Not listed
+Compliance officers,Business & financial,Occupation,2023,1597.0,1377.0,13.8,Yes,10 smallest,Not listed
+Compliance officers,Business & financial,Occupation,2024,1990.0,1402.0,29.5,Yes,10 smallest,Not listed
+Compliance officers,Business & financial,Occupation,2025,1551.0,1495.0,3.6,Yes,10 smallest,Not listed
+Human resources workers,Business & financial,Occupation,2023,1367.0,1259.0,7.9,Yes,Not listed,Not listed
+Human resources workers,Business & financial,Occupation,2024,1520.0,1424.0,6.3,Yes,Not listed,Not listed
+Human resources workers,Business & financial,Occupation,2025,1763.0,1425.0,19.2,Yes,Not listed,Not listed
+Training and development specialists,Business & financial,Occupation,2023,1648.0,1222.0,25.8,No,Not listed,Not listed
+Training and development specialists,Business & financial,Occupation,2024,1466.0,1337.0,8.8,No,Not listed,Not listed
+Training and development specialists,Business & financial,Occupation,2025,1406.0,1459.0,-3.8,No,Not listed,Not listed
+Logisticians,Business & financial,Occupation,2023,1207.0,994.0,17.6,No,Not listed,Not listed
+Logisticians,Business & financial,Occupation,2024,1352.0,1003.0,25.8,No,Not listed,Not listed
+Logisticians,Business & financial,Occupation,2025,1404.0,1190.0,15.2,No,Not listed,Not listed
+Project management specialists,Business & financial,Occupation,2023,1919.0,1661.0,13.4,Yes,10 smallest,Not listed
+Project management specialists,Business & financial,Occupation,2024,1889.0,1803.0,4.6,Yes,10 smallest,Not listed
+Project management specialists,Business & financial,Occupation,2025,2099.0,1977.0,5.8,Yes,10 smallest,Not listed
+Management analysts,Business & financial,Occupation,2023,1993.0,1817.0,8.8,Yes,Not listed,Not listed
+Management analysts,Business & financial,Occupation,2024,2006.0,1894.0,5.6,Yes,Not listed,Not listed
+Management analysts,Business & financial,Occupation,2025,1918.0,1689.0,11.9,Yes,Not listed,Not listed
+Market research analysts and marketing specialists,Business & financial,Occupation,2023,1771.0,1552.0,12.4,Yes,Not listed,Not listed
+Market research analysts and marketing specialists,Business & financial,Occupation,2024,1881.0,1613.0,14.2,Yes,Not listed,Not listed
+Market research analysts and marketing specialists,Business & financial,Occupation,2025,1978.0,1690.0,14.6,Yes,Not listed,Not listed
+"Business operations specialists, all other",Business & financial,Occupation,2023,1737.0,1224.0,29.5,Yes,Not listed,Not listed
+"Business operations specialists, all other",Business & financial,Occupation,2024,1619.0,1243.0,23.2,Yes,Not listed,Not listed
+"Business operations specialists, all other",Business & financial,Occupation,2025,1603.0,1257.0,21.6,Yes,Not listed,Not listed
+Accountants and auditors,Business & financial,Occupation,2023,1644.0,1504.0,8.5,Yes,Not listed,Widening
+Accountants and auditors,Business & financial,Occupation,2024,1853.0,1517.0,18.1,Yes,Not listed,Widening
+Accountants and auditors,Business & financial,Occupation,2025,1941.0,1576.0,18.8,Yes,Not listed,Widening
+Financial and investment analysts,Business & financial,Occupation,2023,1760.0,1643.0,6.6,Yes,Not listed,Not listed
+Financial and investment analysts,Business & financial,Occupation,2024,1985.0,1734.0,12.6,Yes,Not listed,Not listed
+Financial and investment analysts,Business & financial,Occupation,2025,2093.0,1780.0,15.0,Yes,Not listed,Not listed
+Personal financial advisors,Business & financial,Occupation,2023,2082.0,1552.0,25.5,Yes,10 largest,Not listed
+Personal financial advisors,Business & financial,Occupation,2024,2309.0,1462.0,36.7,Yes,10 largest,Not listed
+Personal financial advisors,Business & financial,Occupation,2025,2122.0,1451.0,31.6,Yes,10 largest,Not listed
+Insurance underwriters,Business & financial,Occupation,2025,1885.0,1485.0,21.2,No,Not listed,Not listed
+Loan officers & credit counselors,Business & financial,Occupation,2023,1457.0,1294.0,11.2,Yes,10 largest,Not listed
+Loan officers & credit counselors,Business & financial,Occupation,2024,1988.0,1071.0,46.1,Yes,10 largest,Not listed
+Loan officers & credit counselors,Business & financial,Occupation,2025,1750.0,1108.0,36.7,Yes,10 largest,Not listed
+Other financial specialists,Business & financial,Occupation,2023,2386.0,1233.0,48.3,No,Not listed,Not listed
+Other financial specialists,Business & financial,Occupation,2024,1996.0,1352.0,32.3,No,Not listed,Not listed
+Other financial specialists,Business & financial,Occupation,2025,1536.0,1493.0,2.8,No,Not listed,Not listed
+Computer and mathematical occupations,Computer & math,Occupation group,2023,1976.0,1628.0,17.6,Yes,Not listed,Not listed
+Computer and mathematical occupations,Computer & math,Occupation group,2024,2043.0,1640.0,19.7,Yes,Not listed,Not listed
+Computer and mathematical occupations,Computer & math,Occupation group,2025,2138.0,1828.0,14.5,Yes,Not listed,Not listed
+Computer systems analysts,Computer & math,Occupation,2023,1894.0,1487.0,21.5,Yes,Not listed,Not listed
+Computer systems analysts,Computer & math,Occupation,2024,1894.0,1518.0,19.9,Yes,Not listed,Not listed
+Computer systems analysts,Computer & math,Occupation,2025,1947.0,1658.0,14.8,Yes,Not listed,Not listed
+Computer programmers,Computer & math,Occupation,2023,1906.0,1760.0,7.7,No,Not listed,Not listed
+Computer programmers,Computer & math,Occupation,2024,1884.0,1454.0,22.8,No,Not listed,Not listed
+Computer programmers,Computer & math,Occupation,2025,2131.0,1406.0,34.0,No,Not listed,Not listed
+Software developers,Computer & math,Occupation,2023,2296.0,2020.0,12.0,Yes,10 smallest,Narrowing
+Software developers,Computer & math,Occupation,2024,2495.0,2238.0,10.3,Yes,10 smallest,Narrowing
+Software developers,Computer & math,Occupation,2025,2523.0,2383.0,5.5,Yes,10 smallest,Narrowing
+Computer support specialists,Computer & math,Occupation,2023,1478.0,1348.0,8.8,Yes,Not listed,Not listed
+Computer support specialists,Computer & math,Occupation,2024,1595.0,1214.0,23.9,Yes,Not listed,Not listed
+Computer support specialists,Computer & math,Occupation,2025,1452.0,1348.0,7.2,Yes,Not listed,Not listed
+"Computer occupations, all other",Computer & math,Occupation,2023,1631.0,1430.0,12.3,Yes,Not listed,Not listed
+"Computer occupations, all other",Computer & math,Occupation,2024,1745.0,1362.0,21.9,Yes,Not listed,Not listed
+"Computer occupations, all other",Computer & math,Occupation,2025,1791.0,1507.0,15.9,Yes,Not listed,Not listed
+Operations research analysts,Computer & math,Occupation,2023,2208.0,1665.0,24.6,No,Not listed,Not listed
+Operations research analysts,Computer & math,Occupation,2024,1870.0,1481.0,20.8,No,Not listed,Not listed
+Operations research analysts,Computer & math,Occupation,2025,1819.0,1573.0,13.5,No,Not listed,Not listed
+Other mathematical science occupations,Computer & math,Occupation,2023,1668.0,1474.0,11.6,Yes,Not listed,Not listed
+Other mathematical science occupations,Computer & math,Occupation,2024,1907.0,1564.0,18.0,Yes,Not listed,Not listed
+Other mathematical science occupations,Computer & math,Occupation,2025,2279.0,1844.0,19.1,Yes,Not listed,Not listed
+Architecture and engineering occupations,Architecture & engineering,Occupation group,2023,1864.0,1635.0,12.3,Yes,Not listed,Not listed
+Architecture and engineering occupations,Architecture & engineering,Occupation group,2024,1896.0,1616.0,14.8,Yes,Not listed,Not listed
+Architecture and engineering occupations,Architecture & engineering,Occupation group,2025,2007.0,1649.0,17.8,Yes,Not listed,Not listed
+"Architects, except landscape and naval",Architecture & engineering,Occupation,2023,1893.0,1691.0,10.7,No,Not listed,Not listed
+"Architects, except landscape and naval",Architecture & engineering,Occupation,2025,2367.0,1521.0,35.7,No,Not listed,Not listed
+Civil engineers,Architecture & engineering,Occupation,2023,1839.0,1465.0,20.3,No,Not listed,Not listed
+Civil engineers,Architecture & engineering,Occupation,2024,1899.0,1552.0,18.3,No,Not listed,Not listed
+Civil engineers,Architecture & engineering,Occupation,2025,2094.0,1706.0,18.5,No,Not listed,Not listed
+"Industrial engineers, including health and safety",Architecture & engineering,Occupation,2023,1766.0,1682.0,4.8,No,Not listed,Not listed
+"Industrial engineers, including health and safety",Architecture & engineering,Occupation,2024,1921.0,1652.0,14.0,No,Not listed,Not listed
+"Industrial engineers, including health and safety",Architecture & engineering,Occupation,2025,2001.0,1613.0,19.4,No,Not listed,Not listed
+Mechanical engineers,Architecture & engineering,Occupation,2025,2091.0,1915.0,8.4,No,Not listed,Not listed
+"Engineers, all other",Architecture & engineering,Occupation,2023,1953.0,1904.0,2.5,No,Not listed,Not listed
+"Engineers, all other",Architecture & engineering,Occupation,2024,2007.0,1773.0,11.7,No,Not listed,Not listed
+"Engineers, all other",Architecture & engineering,Occupation,2025,2190.0,2079.0,5.1,No,Not listed,Not listed
+"Other engineering technologists and technicians, except drafters",Architecture & engineering,Occupation,2023,1287.0,982.0,23.7,No,Not listed,Not listed
+"Other engineering technologists and technicians, except drafters",Architecture & engineering,Occupation,2024,1322.0,1077.0,18.5,No,Not listed,Not listed
+"Other engineering technologists and technicians, except drafters",Architecture & engineering,Occupation,2025,1368.0,1027.0,24.9,No,Not listed,Not listed
+"Life, physical, and social science occupations","Life, physical & social science",Occupation group,2023,1658.0,1445.0,12.8,Yes,Not listed,Not listed
+"Life, physical, and social science occupations","Life, physical & social science",Occupation group,2024,1755.0,1518.0,13.5,Yes,Not listed,Not listed
+"Life, physical, and social science occupations","Life, physical & social science",Occupation group,2025,1731.0,1405.0,18.8,Yes,Not listed,Not listed
+Medical scientists,"Life, physical & social science",Occupation,2023,2290.0,1537.0,32.9,No,Not listed,Not listed
+Medical scientists,"Life, physical & social science",Occupation,2024,1977.0,1881.0,4.9,No,Not listed,Not listed
+"Physical scientists, all other","Life, physical & social science",Occupation,2023,1742.0,1649.0,5.3,Yes,Not listed,Not listed
+"Physical scientists, all other","Life, physical & social science",Occupation,2024,1914.0,1729.0,9.7,Yes,Not listed,Not listed
+"Physical scientists, all other","Life, physical & social science",Occupation,2025,1977.0,1566.0,20.8,Yes,Not listed,Not listed
+"Other life, physical, and social science technicians","Life, physical & social science",Occupation,2023,1430.0,1275.0,10.8,No,Not listed,Not listed
+"Other life, physical, and social science technicians","Life, physical & social science",Occupation,2024,1285.0,1133.0,11.8,No,Not listed,Not listed
+"Other life, physical, and social science technicians","Life, physical & social science",Occupation,2025,1440.0,1147.0,20.3,No,Not listed,Not listed
+Community and social service occupations,Community & social service,Occupation group,2023,1157.0,1144.0,1.1,Yes,Not listed,Not listed
+Community and social service occupations,Community & social service,Occupation group,2024,1186.0,1155.0,2.6,Yes,Not listed,Not listed
+Community and social service occupations,Community & social service,Occupation group,2025,1356.0,1225.0,9.7,Yes,Not listed,Not listed
+"Educational, guidance, and career counselors and advisors",Community & social service,Occupation,2023,1227.0,1158.0,5.6,No,Not listed,Not listed
+"Educational, guidance, and career counselors and advisors",Community & social service,Occupation,2024,1157.0,1225.0,-5.9,No,Not listed,Not listed
+"Educational, guidance, and career counselors and advisors",Community & social service,Occupation,2025,1160.0,1396.0,-20.3,No,Not listed,Not listed
+"Counselors, all other",Community & social service,Occupation,2023,1248.0,1011.0,19.0,No,Not listed,Not listed
+"Counselors, all other",Community & social service,Occupation,2024,1483.0,1033.0,30.3,No,Not listed,Not listed
+"Counselors, all other",Community & social service,Occupation,2025,1073.0,1155.0,-7.6,No,Not listed,Not listed
+"Social workers, all other",Community & social service,Occupation,2023,1253.0,1228.0,2.0,No,Not listed,Not listed
+"Social workers, all other",Community & social service,Occupation,2024,1235.0,1225.0,0.8,No,Not listed,Not listed
+"Social workers, all other",Community & social service,Occupation,2025,1536.0,1255.0,18.3,No,Not listed,Not listed
+Social and human service assistants,Community & social service,Occupation,2023,967.0,962.0,0.5,No,Not listed,Not listed
+Social and human service assistants,Community & social service,Occupation,2024,1056.0,1024.0,3.0,No,Not listed,Not listed
+Clergy,Community & social service,Occupation,2024,1159.0,1140.0,1.6,No,Not listed,Not listed
+Clergy,Community & social service,Occupation,2025,1379.0,1267.0,8.1,No,Not listed,Not listed
+Legal occupations,Legal,Occupation group,2023,2301.0,1543.0,32.9,Yes,Not listed,Not listed
+Legal occupations,Legal,Occupation group,2024,2475.0,1580.0,36.2,Yes,Not listed,Not listed
+Legal occupations,Legal,Occupation group,2025,2687.0,1592.0,40.8,Yes,Not listed,Not listed
+Lawyers,Legal,Occupation,2023,2505.0,2330.0,7.0,Yes,Not listed,Widening
+Lawyers,Legal,Occupation,2024,2857.0,2296.0,19.6,Yes,Not listed,Widening
+Lawyers,Legal,Occupation,2025,2890.0,2321.0,19.7,Yes,Not listed,Widening
+Paralegals and legal assistants,Legal,Occupation,2023,1425.0,1125.0,21.1,No,Not listed,Not listed
+Paralegals and legal assistants,Legal,Occupation,2024,1409.0,1156.0,18.0,No,Not listed,Not listed
+Paralegals and legal assistants,Legal,Occupation,2025,1896.0,1166.0,38.5,No,Not listed,Not listed
+"Education, training, and library occupations",Education & library,Occupation group,2023,1376.0,1134.0,17.6,Yes,Not listed,Not listed
+"Education, training, and library occupations",Education & library,Occupation group,2024,1414.0,1146.0,19.0,Yes,Not listed,Not listed
+"Education, training, and library occupations",Education & library,Occupation group,2025,1467.0,1172.0,20.1,Yes,Not listed,Not listed
+Postsecondary teachers,Education & library,Occupation,2023,1852.0,1565.0,15.5,Yes,Not listed,Not listed
+Postsecondary teachers,Education & library,Occupation,2024,1898.0,1680.0,11.5,Yes,Not listed,Not listed
+Postsecondary teachers,Education & library,Occupation,2025,1967.0,1739.0,11.6,Yes,Not listed,Not listed
+Elementary and middle school teachers,Education & library,Occupation,2023,1370.0,1220.0,10.9,Yes,Not listed,Not listed
+Elementary and middle school teachers,Education & library,Occupation,2024,1384.0,1226.0,11.4,Yes,Not listed,Not listed
+Elementary and middle school teachers,Education & library,Occupation,2025,1386.0,1259.0,9.2,Yes,Not listed,Not listed
+Secondary school teachers,Education & library,Occupation,2023,1347.0,1213.0,9.9,Yes,Not listed,Not listed
+Secondary school teachers,Education & library,Occupation,2024,1415.0,1346.0,4.9,Yes,Not listed,Not listed
+Secondary school teachers,Education & library,Occupation,2025,1504.0,1405.0,6.6,Yes,Not listed,Not listed
+Special education teachers,Education & library,Occupation,2025,1429.0,1261.0,11.8,No,Not listed,Not listed
+Other teachers and instructors,Education & library,Occupation,2023,1242.0,1124.0,9.5,Yes,Not listed,Not listed
+Other teachers and instructors,Education & library,Occupation,2024,1299.0,1040.0,19.9,Yes,Not listed,Not listed
+Other teachers and instructors,Education & library,Occupation,2025,1401.0,1117.0,20.3,Yes,Not listed,Not listed
+Teaching assistants,Education & library,Occupation,2023,772.0,685.0,11.3,Yes,Not listed,Not listed
+Teaching assistants,Education & library,Occupation,2024,880.0,716.0,18.6,Yes,Not listed,Not listed
+Teaching assistants,Education & library,Occupation,2025,879.0,745.0,15.2,Yes,Not listed,Not listed
+"Arts, design, entertainment, sports, and media occupations","Arts, design, media & sports",Occupation group,2023,1381.0,1271.0,8.0,Yes,Not listed,Not listed
+"Arts, design, entertainment, sports, and media occupations","Arts, design, media & sports",Occupation group,2024,1516.0,1302.0,14.1,Yes,Not listed,Not listed
+"Arts, design, entertainment, sports, and media occupations","Arts, design, media & sports",Occupation group,2025,1501.0,1348.0,10.2,Yes,Not listed,Not listed
+Graphic designers,"Arts, design, media & sports",Occupation,2023,1294.0,1221.0,5.6,No,Not listed,Not listed
+Graphic designers,"Arts, design, media & sports",Occupation,2024,1430.0,1224.0,14.4,No,Not listed,Not listed
+Graphic designers,"Arts, design, media & sports",Occupation,2025,1253.0,1166.0,6.9,No,Not listed,Not listed
+Other designers,"Arts, design, media & sports",Occupation,2023,1495.0,1408.0,5.8,No,Not listed,Not listed
+Other designers,"Arts, design, media & sports",Occupation,2024,1825.0,1367.0,25.1,No,Not listed,Not listed
+Other designers,"Arts, design, media & sports",Occupation,2025,1632.0,1429.0,12.4,No,Not listed,Not listed
+Producers and directors,"Arts, design, media & sports",Occupation,2023,1312.0,1609.0,-22.6,No,Not listed,Not listed
+Producers and directors,"Arts, design, media & sports",Occupation,2024,1483.0,1898.0,-28.0,No,Not listed,Not listed
+Producers and directors,"Arts, design, media & sports",Occupation,2025,1773.0,1802.0,-1.6,No,Not listed,Not listed
+Coaches and scouts,"Arts, design, media & sports",Occupation,2025,1280.0,1128.0,11.9,No,Not listed,Not listed
+Healthcare practitioners and technical occupations,Healthcare practitioners,Occupation group,2023,1682.0,1341.0,20.3,Yes,Not listed,Not listed
+Healthcare practitioners and technical occupations,Healthcare practitioners,Occupation group,2024,1773.0,1400.0,21.0,Yes,Not listed,Not listed
+Healthcare practitioners and technical occupations,Healthcare practitioners,Occupation group,2025,1840.0,1464.0,20.4,Yes,Not listed,Not listed
+Pharmacists,Healthcare practitioners,Occupation,2023,2238.0,2180.0,2.6,Yes,10 smallest,Not listed
+Pharmacists,Healthcare practitioners,Occupation,2024,2582.0,2320.0,10.1,Yes,10 smallest,Not listed
+Pharmacists,Healthcare practitioners,Occupation,2025,2520.0,2471.0,1.9,Yes,10 smallest,Not listed
+Other physicians,Healthcare practitioners,Occupation,2023,2920.0,2907.0,0.4,Yes,Not listed,Not listed
+Other physicians,Healthcare practitioners,Occupation,2024,3506.0,3167.0,9.7,Yes,Not listed,Not listed
+Other physicians,Healthcare practitioners,Occupation,2025,3133.0,2915.0,7.0,Yes,Not listed,Not listed
+Physical therapists,Healthcare practitioners,Occupation,2023,1715.0,1526.0,11.0,No,Not listed,Not listed
+Physical therapists,Healthcare practitioners,Occupation,2024,1732.0,1535.0,11.4,No,Not listed,Not listed
+Physical therapists,Healthcare practitioners,Occupation,2025,1828.0,1710.0,6.5,No,Not listed,Not listed
+Registered nurses,Healthcare practitioners,Occupation,2023,1657.0,1409.0,15.0,Yes,Not listed,Widening
+Registered nurses,Healthcare practitioners,Occupation,2024,1761.0,1476.0,16.2,Yes,Not listed,Widening
+Registered nurses,Healthcare practitioners,Occupation,2025,1900.0,1517.0,20.2,Yes,Not listed,Widening
+Clinical laboratory technologists and technicians,Healthcare practitioners,Occupation,2023,1172.0,1089.0,7.1,No,Not listed,Not listed
+Clinical laboratory technologists and technicians,Healthcare practitioners,Occupation,2024,1363.0,1155.0,15.3,No,Not listed,Not listed
+Clinical laboratory technologists and technicians,Healthcare practitioners,Occupation,2025,1438.0,1183.0,17.7,No,Not listed,Not listed
+Radiologic technologists and technicians,Healthcare practitioners,Occupation,2023,1483.0,1321.0,10.9,No,Not listed,Not listed
+Radiologic technologists and technicians,Healthcare practitioners,Occupation,2024,1465.0,1228.0,16.2,No,Not listed,Not listed
+Radiologic technologists and technicians,Healthcare practitioners,Occupation,2025,1478.0,1221.0,17.4,No,Not listed,Not listed
+Emergency medical technicians,Healthcare practitioners,Occupation,2024,1021.0,868.0,15.0,No,Not listed,Not listed
+Pharmacy technicians,Healthcare practitioners,Occupation,2023,992.0,886.0,10.7,No,Not listed,Not listed
+Pharmacy technicians,Healthcare practitioners,Occupation,2024,885.0,889.0,-0.5,No,Not listed,Not listed
+Pharmacy technicians,Healthcare practitioners,Occupation,2025,1030.0,909.0,11.7,No,Not listed,Not listed
+Licensed practical and licensed vocational nurses,Healthcare practitioners,Occupation,2023,1018.0,984.0,3.3,No,Not listed,Not listed
+Licensed practical and licensed vocational nurses,Healthcare practitioners,Occupation,2024,1150.0,1010.0,12.2,No,Not listed,Not listed
+Healthcare support occupations,Healthcare support,Occupation group,2023,794.0,704.0,11.3,Yes,Not listed,Not listed
+Healthcare support occupations,Healthcare support,Occupation group,2024,841.0,741.0,11.9,Yes,Not listed,Not listed
+Healthcare support occupations,Healthcare support,Occupation group,2025,833.0,779.0,6.5,Yes,Not listed,Not listed
+Home health aides,Healthcare support,Occupation,2023,709.0,625.0,11.8,No,Not listed,Not listed
+Home health aides,Healthcare support,Occupation,2024,765.0,696.0,9.0,No,Not listed,Not listed
+Personal care aides,Healthcare support,Occupation,2023,751.0,668.0,11.1,Yes,10 smallest,Narrowing
+Personal care aides,Healthcare support,Occupation,2024,739.0,707.0,4.3,Yes,10 smallest,Narrowing
+Personal care aides,Healthcare support,Occupation,2025,767.0,743.0,3.1,Yes,10 smallest,Narrowing
+Nursing assistants,Healthcare support,Occupation,2023,765.0,695.0,9.2,No,Not listed,Not listed
+Nursing assistants,Healthcare support,Occupation,2024,850.0,743.0,12.6,No,Not listed,Not listed
+Nursing assistants,Healthcare support,Occupation,2025,792.0,760.0,4.0,No,Not listed,Not listed
+Medical assistants,Healthcare support,Occupation,2023,904.0,738.0,18.4,No,Not listed,Not listed
+Medical assistants,Healthcare support,Occupation,2025,1073.0,841.0,21.6,No,Not listed,Not listed
+Other healthcare support workers,Healthcare support,Occupation,2023,919.0,790.0,14.0,No,Not listed,Not listed
+Other healthcare support workers,Healthcare support,Occupation,2024,1037.0,822.0,20.7,No,Not listed,Not listed
+Other healthcare support workers,Healthcare support,Occupation,2025,1010.0,871.0,13.8,No,Not listed,Not listed
+Protective service occupations,Protective service,Occupation group,2023,1190.0,884.0,25.7,Yes,Not listed,Not listed
+Protective service occupations,Protective service,Occupation group,2024,1187.0,906.0,23.7,Yes,Not listed,Not listed
+Protective service occupations,Protective service,Occupation group,2025,1282.0,966.0,24.6,Yes,Not listed,Not listed
+Correctional officers and jailers,Protective service,Occupation,2023,1133.0,914.0,19.3,No,Not listed,Not listed
+Correctional officers and jailers,Protective service,Occupation,2024,1048.0,897.0,14.4,No,Not listed,Not listed
+Correctional officers and jailers,Protective service,Occupation,2025,1269.0,993.0,21.7,No,Not listed,Not listed
+Detectives and criminal investigators,Protective service,Occupation,2025,1912.0,1331.0,30.4,No,Not listed,Not listed
+Police officers,Protective service,Occupation,2023,1363.0,1034.0,24.1,No,Not listed,Not listed
+Police officers,Protective service,Occupation,2024,1494.0,1221.0,18.3,No,Not listed,Not listed
+Police officers,Protective service,Occupation,2025,1534.0,1174.0,23.5,No,Not listed,Not listed
+Private detectives and investigators,Protective service,Occupation,2024,1308.0,1305.0,0.2,No,Not listed,Not listed
+Private detectives and investigators,Protective service,Occupation,2025,1820.0,1157.0,36.4,No,Not listed,Not listed
+Security guards,Protective service,Occupation,2023,811.0,717.0,11.6,Yes,Not listed,Not listed
+Security guards,Protective service,Occupation,2024,792.0,718.0,9.3,Yes,Not listed,Not listed
+Security guards,Protective service,Occupation,2025,843.0,787.0,6.6,Yes,Not listed,Not listed
+Food preparation and serving related occupations,Food preparation & serving,Occupation group,2023,700.0,618.0,11.7,Yes,Not listed,Not listed
+Food preparation and serving related occupations,Food preparation & serving,Occupation group,2024,717.0,653.0,8.9,Yes,Not listed,Not listed
+Food preparation and serving related occupations,Food preparation & serving,Occupation group,2025,749.0,664.0,11.3,Yes,Not listed,Not listed
+Chefs and head cooks,Food preparation & serving,Occupation,2023,854.0,690.0,19.2,No,Not listed,Not listed
+Chefs and head cooks,Food preparation & serving,Occupation,2024,909.0,784.0,13.8,No,Not listed,Not listed
+Chefs and head cooks,Food preparation & serving,Occupation,2025,964.0,920.0,4.6,No,Not listed,Not listed
+First-line supervisors of food preparation and serving workers,Food preparation & serving,Occupation,2023,819.0,677.0,17.3,Yes,Not listed,Not listed
+First-line supervisors of food preparation and serving workers,Food preparation & serving,Occupation,2024,893.0,803.0,10.1,Yes,Not listed,Not listed
+First-line supervisors of food preparation and serving workers,Food preparation & serving,Occupation,2025,863.0,740.0,14.3,Yes,Not listed,Not listed
+Cooks,Food preparation & serving,Occupation,2023,682.0,608.0,10.9,Yes,Not listed,Not listed
+Cooks,Food preparation & serving,Occupation,2024,694.0,617.0,11.1,Yes,Not listed,Not listed
+Cooks,Food preparation & serving,Occupation,2025,707.0,660.0,6.6,Yes,Not listed,Not listed
+Food preparation workers,Food preparation & serving,Occupation,2023,645.0,600.0,7.0,Yes,10 smallest,Not listed
+Food preparation workers,Food preparation & serving,Occupation,2024,662.0,638.0,3.6,Yes,10 smallest,Not listed
+Food preparation workers,Food preparation & serving,Occupation,2025,660.0,647.0,2.0,Yes,10 smallest,Not listed
+Bartenders,Food preparation & serving,Occupation,2023,768.0,745.0,3.0,No,Not listed,Not listed
+Bartenders,Food preparation & serving,Occupation,2024,829.0,719.0,13.3,No,Not listed,Not listed
+Bartenders,Food preparation & serving,Occupation,2025,1197.0,841.0,29.7,No,Not listed,Not listed
+Fast food and counter workers,Food preparation & serving,Occupation,2023,639.0,595.0,6.9,No,Not listed,Not listed
+Fast food and counter workers,Food preparation & serving,Occupation,2024,676.0,613.0,9.3,No,Not listed,Not listed
+Fast food and counter workers,Food preparation & serving,Occupation,2025,617.0,608.0,1.5,No,Not listed,Not listed
+Waiters and waitresses,Food preparation & serving,Occupation,2023,684.0,617.0,9.8,Yes,Not listed,Not listed
+Waiters and waitresses,Food preparation & serving,Occupation,2024,698.0,642.0,8.0,Yes,Not listed,Not listed
+Waiters and waitresses,Food preparation & serving,Occupation,2025,752.0,633.0,15.8,Yes,Not listed,Not listed
+"Food servers, nonrestaurant",Food preparation & serving,Occupation,2024,823.0,635.0,22.8,No,Not listed,Not listed
+Dining room and cafeteria attendants and bartender helpers,Food preparation & serving,Occupation,2023,607.0,588.0,3.1,No,Not listed,Not listed
+Dining room and cafeteria attendants and bartender helpers,Food preparation & serving,Occupation,2024,722.0,615.0,14.8,No,Not listed,Not listed
+Building and grounds cleaning and maintenance occupations,Building & grounds cleaning,Occupation group,2023,749.0,621.0,17.1,Yes,Not listed,Not listed
+Building and grounds cleaning and maintenance occupations,Building & grounds cleaning,Occupation group,2024,780.0,674.0,13.6,Yes,Not listed,Not listed
+Building and grounds cleaning and maintenance occupations,Building & grounds cleaning,Occupation group,2025,821.0,685.0,16.6,Yes,Not listed,Not listed
+First-line supervisors of housekeeping and janitorial workers,Building & grounds cleaning,Occupation,2023,1050.0,699.0,33.4,No,Not listed,Not listed
+First-line supervisors of housekeeping and janitorial workers,Building & grounds cleaning,Occupation,2024,1117.0,837.0,25.1,No,Not listed,Not listed
+First-line supervisors of housekeeping and janitorial workers,Building & grounds cleaning,Occupation,2025,1014.0,879.0,13.3,No,Not listed,Not listed
+Janitors and building cleaners,Building & grounds cleaning,Occupation,2023,745.0,626.0,16.0,Yes,Not listed,Not listed
+Janitors and building cleaners,Building & grounds cleaning,Occupation,2024,779.0,651.0,16.4,Yes,Not listed,Not listed
+Janitors and building cleaners,Building & grounds cleaning,Occupation,2025,821.0,666.0,18.9,Yes,Not listed,Not listed
+Maids and housekeeping cleaners,Building & grounds cleaning,Occupation,2023,686.0,611.0,10.9,Yes,Not listed,Not listed
+Maids and housekeeping cleaners,Building & grounds cleaning,Occupation,2024,710.0,674.0,5.1,Yes,Not listed,Not listed
+Maids and housekeeping cleaners,Building & grounds cleaning,Occupation,2025,789.0,671.0,15.0,Yes,Not listed,Not listed
+Landscaping and groundskeeping workers,Building & grounds cleaning,Occupation,2025,785.0,761.0,3.1,No,Not listed,Not listed
+Personal care and service occupations,Personal care & service,Occupation group,2023,779.0,706.0,9.4,Yes,Not listed,Not listed
+Personal care and service occupations,Personal care & service,Occupation group,2024,880.0,725.0,17.6,Yes,Not listed,Not listed
+Personal care and service occupations,Personal care & service,Occupation group,2025,858.0,734.0,14.5,Yes,Not listed,Not listed
+Recreation workers,Personal care & service,Occupation,2023,801.0,716.0,10.6,No,Not listed,Not listed
+Sales and related occupations,Sales,Occupation group,2023,1196.0,830.0,30.6,Yes,Not listed,Not listed
+Sales and related occupations,Sales,Occupation group,2024,1264.0,880.0,30.4,Yes,Not listed,Not listed
+Sales and related occupations,Sales,Occupation group,2025,1258.0,906.0,28.0,Yes,Not listed,Not listed
+First-line supervisors of retail sales workers,Sales,Occupation,2023,1094.0,904.0,17.4,Yes,Not listed,Not listed
+First-line supervisors of retail sales workers,Sales,Occupation,2024,1152.0,903.0,21.6,Yes,Not listed,Not listed
+First-line supervisors of retail sales workers,Sales,Occupation,2025,1197.0,927.0,22.6,Yes,Not listed,Not listed
+First-line supervisors of non-retail sales workers,Sales,Occupation,2023,1464.0,1151.0,21.4,Yes,Not listed,Not listed
+First-line supervisors of non-retail sales workers,Sales,Occupation,2024,1562.0,1117.0,28.5,Yes,Not listed,Not listed
+First-line supervisors of non-retail sales workers,Sales,Occupation,2025,1497.0,1265.0,15.5,Yes,Not listed,Not listed
+Cashiers,Sales,Occupation,2023,616.0,602.0,2.3,Yes,Not listed,Not listed
+Cashiers,Sales,Occupation,2024,684.0,616.0,9.9,Yes,Not listed,Not listed
+Cashiers,Sales,Occupation,2025,694.0,617.0,11.1,Yes,Not listed,Not listed
+Retail salespersons,Sales,Occupation,2023,988.0,710.0,28.1,Yes,10 largest,Not listed
+Retail salespersons,Sales,Occupation,2024,988.0,765.0,22.6,Yes,10 largest,Not listed
+Retail salespersons,Sales,Occupation,2025,1050.0,741.0,29.4,Yes,10 largest,Not listed
+Advertising sales agents,Sales,Occupation,2023,1728.0,1398.0,19.1,No,Not listed,Not listed
+Advertising sales agents,Sales,Occupation,2024,2099.0,1636.0,22.1,No,Not listed,Not listed
+Insurance sales agents,Sales,Occupation,2023,1310.0,927.0,29.2,Yes,10 largest,Not listed
+Insurance sales agents,Sales,Occupation,2024,1414.0,966.0,31.7,Yes,10 largest,Not listed
+Insurance sales agents,Sales,Occupation,2025,1435.0,1087.0,24.3,Yes,10 largest,Not listed
+"Securities, commodities, and financial services sales agents",Sales,Occupation,2023,2412.0,1654.0,31.4,No,Not listed,Not listed
+"Securities, commodities, and financial services sales agents",Sales,Occupation,2024,2305.0,1225.0,46.9,No,Not listed,Not listed
+"Sales reps, services",Sales,Occupation,2023,1451.0,1137.0,21.6,Yes,Not listed,Not listed
+"Sales reps, services",Sales,Occupation,2024,1543.0,1159.0,24.9,Yes,Not listed,Not listed
+"Sales reps, services",Sales,Occupation,2025,1641.0,1263.0,23.0,Yes,Not listed,Not listed
+"Sales representatives, wholesale and manufacturing",Sales,Occupation,2023,1535.0,1215.0,20.8,Yes,Not listed,Not listed
+"Sales representatives, wholesale and manufacturing",Sales,Occupation,2024,1652.0,1201.0,27.3,Yes,Not listed,Not listed
+"Sales representatives, wholesale and manufacturing",Sales,Occupation,2025,1532.0,1272.0,17.0,Yes,Not listed,Not listed
+Real estate brokers and sales agents,Sales,Occupation,2023,1444.0,1215.0,15.9,Yes,Not listed,Not listed
+Real estate brokers and sales agents,Sales,Occupation,2024,1743.0,1147.0,34.2,Yes,Not listed,Not listed
+Real estate brokers and sales agents,Sales,Occupation,2025,1460.0,1180.0,19.2,Yes,Not listed,Not listed
+"Sales and related workers, all other",Sales,Occupation,2023,1019.0,807.0,20.8,Yes,Not listed,Not listed
+"Sales and related workers, all other",Sales,Occupation,2024,1139.0,934.0,18.0,Yes,Not listed,Not listed
+"Sales and related workers, all other",Sales,Occupation,2025,1248.0,1085.0,13.1,Yes,Not listed,Not listed
+Office and administrative support occupations,Office & admin support,Occupation group,2023,983.0,864.0,12.1,Yes,Not listed,Not listed
+Office and administrative support occupations,Office & admin support,Occupation group,2024,1054.0,898.0,14.8,Yes,Not listed,Not listed
+Office and administrative support occupations,Office & admin support,Occupation group,2025,1113.0,945.0,15.1,Yes,Not listed,Not listed
+First-line supervisors of office and administrative support workers,Office & admin support,Occupation,2023,1209.0,1075.0,11.1,Yes,Not listed,Not listed
+First-line supervisors of office and administrative support workers,Office & admin support,Occupation,2024,1358.0,1089.0,19.8,Yes,Not listed,Not listed
+First-line supervisors of office and administrative support workers,Office & admin support,Occupation,2025,1368.0,1114.0,18.6,Yes,Not listed,Not listed
+"Bookkeeping, accounting, and auditing clerks",Office & admin support,Occupation,2023,1100.0,922.0,16.2,Yes,Not listed,Not listed
+"Bookkeeping, accounting, and auditing clerks",Office & admin support,Occupation,2024,1154.0,936.0,18.9,Yes,Not listed,Not listed
+"Bookkeeping, accounting, and auditing clerks",Office & admin support,Occupation,2025,1196.0,1011.0,15.5,Yes,Not listed,Not listed
+"Financial clerks, all other",Office & admin support,Occupation,2023,1335.0,1009.0,24.4,No,Not listed,Not listed
+"Financial clerks, all other",Office & admin support,Occupation,2025,1629.0,1235.0,24.2,No,Not listed,Not listed
+Customer service representatives,Office & admin support,Occupation,2023,918.0,799.0,13.0,Yes,Not listed,Not listed
+Customer service representatives,Office & admin support,Occupation,2024,936.0,836.0,10.7,Yes,Not listed,Not listed
+Customer service representatives,Office & admin support,Occupation,2025,1053.0,903.0,14.2,Yes,Not listed,Not listed
+Receptionists and information clerks,Office & admin support,Occupation,2023,770.0,749.0,2.7,No,Not listed,Not listed
+Receptionists and information clerks,Office & admin support,Occupation,2024,900.0,756.0,16.0,No,Not listed,Not listed
+Receptionists and information clerks,Office & admin support,Occupation,2025,843.0,817.0,3.1,No,Not listed,Not listed
+Couriers and messengers,Office & admin support,Occupation,2023,885.0,711.0,19.7,Yes,10 smallest,Narrowing
+Couriers and messengers,Office & admin support,Occupation,2024,931.0,775.0,16.8,Yes,10 smallest,Narrowing
+Couriers and messengers,Office & admin support,Occupation,2025,871.0,822.0,5.6,Yes,10 smallest,Narrowing
+"Dispatchers, except police, fire, and ambulance",Office & admin support,Occupation,2023,1128.0,852.0,24.5,No,Not listed,Not listed
+"Dispatchers, except police, fire, and ambulance",Office & admin support,Occupation,2024,1026.0,926.0,9.7,No,Not listed,Not listed
+"Dispatchers, except police, fire, and ambulance",Office & admin support,Occupation,2025,1101.0,996.0,9.5,No,Not listed,Not listed
+Postal service mail carriers,Office & admin support,Occupation,2023,1194.0,1015.0,15.0,No,Not listed,Not listed
+Postal service mail carriers,Office & admin support,Occupation,2024,1241.0,1164.0,6.2,No,Not listed,Not listed
+Postal service mail carriers,Office & admin support,Occupation,2025,1326.0,1148.0,13.4,No,Not listed,Not listed
+"Production, planning, and expediting clerks",Office & admin support,Occupation,2023,1335.0,1333.0,0.1,No,Not listed,Not listed
+"Production, planning, and expediting clerks",Office & admin support,Occupation,2024,1386.0,1164.0,16.0,No,Not listed,Not listed
+"Production, planning, and expediting clerks",Office & admin support,Occupation,2025,1460.0,1124.0,23.0,No,Not listed,Not listed
+"Shipping, receiving, and inventory clerks",Office & admin support,Occupation,2023,827.0,789.0,4.6,Yes,Not listed,Not listed
+"Shipping, receiving, and inventory clerks",Office & admin support,Occupation,2024,888.0,788.0,11.3,Yes,Not listed,Not listed
+"Shipping, receiving, and inventory clerks",Office & admin support,Occupation,2025,909.0,799.0,12.1,Yes,Not listed,Not listed
+"Secretaries and administrative assistants, except legal, medical, and executive",Office & admin support,Occupation,2023,1101.0,882.0,19.9,No,Not listed,Not listed
+"Secretaries and administrative assistants, except legal, medical, and executive",Office & admin support,Occupation,2024,1090.0,918.0,15.8,No,Not listed,Not listed
+"Secretaries and administrative assistants, except legal, medical, and executive",Office & admin support,Occupation,2025,1298.0,940.0,27.6,No,Not listed,Not listed
+Data entry keyers,Office & admin support,Occupation,2023,819.0,809.0,1.2,No,Not listed,Not listed
+Data entry keyers,Office & admin support,Occupation,2025,910.0,884.0,2.9,No,Not listed,Not listed
+Insurance claims and policy processing clerks,Office & admin support,Occupation,2023,1062.0,896.0,15.6,No,Not listed,Not listed
+Insurance claims and policy processing clerks,Office & admin support,Occupation,2024,986.0,882.0,10.5,No,Not listed,Not listed
+Insurance claims and policy processing clerks,Office & admin support,Occupation,2025,1016.0,883.0,13.1,No,Not listed,Not listed
+"Office clerks, general",Office & admin support,Occupation,2023,867.0,824.0,5.0,Yes,Not listed,Not listed
+"Office clerks, general",Office & admin support,Occupation,2024,1003.0,847.0,15.6,Yes,Not listed,Not listed
+"Office clerks, general",Office & admin support,Occupation,2025,1186.0,924.0,22.1,Yes,Not listed,Not listed
+"Office and administrative support workers, all other",Office & admin support,Occupation,2023,1038.0,988.0,4.8,Yes,Not listed,Not listed
+"Office and administrative support workers, all other",Office & admin support,Occupation,2024,1072.0,999.0,6.8,Yes,Not listed,Not listed
+"Office and administrative support workers, all other",Office & admin support,Occupation,2025,1151.0,1059.0,8.0,Yes,Not listed,Not listed
+"Farming, fishing, and forestry occupations","Farming, fishing & forestry",Occupation group,2023,728.0,614.0,15.7,Yes,Not listed,Not listed
+"Farming, fishing, and forestry occupations","Farming, fishing & forestry",Occupation group,2024,733.0,684.0,6.7,Yes,Not listed,Not listed
+"Farming, fishing, and forestry occupations","Farming, fishing & forestry",Occupation group,2025,781.0,656.0,16.0,Yes,Not listed,Not listed
+Miscellaneous agricultural workers,"Farming, fishing & forestry",Occupation,2023,704.0,598.0,15.1,Yes,Not listed,Not listed
+Miscellaneous agricultural workers,"Farming, fishing & forestry",Occupation,2024,716.0,678.0,5.3,Yes,Not listed,Not listed
+Miscellaneous agricultural workers,"Farming, fishing & forestry",Occupation,2025,776.0,633.0,18.4,Yes,Not listed,Not listed
+Construction and extraction occupations,Construction & extraction,Occupation group,2023,991.0,795.0,19.8,Yes,Not listed,Not listed
+Construction and extraction occupations,Construction & extraction,Occupation group,2024,1022.0,853.0,16.5,Yes,Not listed,Not listed
+Construction and extraction occupations,Construction & extraction,Occupation group,2025,1105.0,977.0,11.6,Yes,Not listed,Not listed
+Construction laborers,Construction & extraction,Occupation,2023,870.0,711.0,18.3,No,Not listed,Not listed
+Construction laborers,Construction & extraction,Occupation,2025,946.0,887.0,6.2,No,Not listed,Not listed
+"Installation, maintenance, and repair occupations","Installation, maintenance & repair",Occupation group,2023,1104.0,875.0,20.7,Yes,Not listed,Not listed
+"Installation, maintenance, and repair occupations","Installation, maintenance & repair",Occupation group,2024,1163.0,922.0,20.7,Yes,Not listed,Not listed
+"Installation, maintenance, and repair occupations","Installation, maintenance & repair",Occupation group,2025,1185.0,1091.0,7.9,Yes,Not listed,Not listed
+Production occupations,Production,Occupation group,2023,966.0,742.0,23.2,Yes,Not listed,Not listed
+Production occupations,Production,Occupation group,2024,989.0,767.0,22.4,Yes,Not listed,Not listed
+Production occupations,Production,Occupation group,2025,1034.0,795.0,23.1,Yes,Not listed,Not listed
+Production supervisors,Production,Occupation,2023,1263.0,914.0,27.6,Yes,10 largest,Not listed
+Production supervisors,Production,Occupation,2024,1335.0,982.0,26.4,Yes,10 largest,Not listed
+Production supervisors,Production,Occupation,2025,1408.0,986.0,30.0,Yes,10 largest,Not listed
+"Electrical, electronics, and electromechanical assemblers",Production,Occupation,2023,887.0,782.0,11.8,No,Not listed,Not listed
+"Electrical, electronics, and electromechanical assemblers",Production,Occupation,2024,912.0,808.0,11.4,No,Not listed,Not listed
+Other assemblers and fabricators,Production,Occupation,2023,852.0,758.0,11.0,Yes,Not listed,Not listed
+Other assemblers and fabricators,Production,Occupation,2024,928.0,767.0,17.3,Yes,Not listed,Not listed
+Other assemblers and fabricators,Production,Occupation,2025,943.0,830.0,12.0,Yes,Not listed,Not listed
+Bakers,Production,Occupation,2023,726.0,656.0,9.6,No,Not listed,Not listed
+Bakers,Production,Occupation,2024,767.0,669.0,12.8,No,Not listed,Not listed
+Bakers,Production,Occupation,2025,828.0,705.0,14.9,No,Not listed,Not listed
+"Butchers and other meat, poultry, and fish processing workers",Production,Occupation,2023,818.0,696.0,14.9,No,Not listed,Not listed
+Other metal workers and plastic workers,Production,Occupation,2023,906.0,684.0,24.5,No,Not listed,Not listed
+Other metal workers and plastic workers,Production,Occupation,2024,913.0,724.0,20.7,No,Not listed,Not listed
+"Inspectors, testers, sorters, samplers, and weighers",Production,Occupation,2023,1010.0,809.0,19.9,Yes,Not listed,Not listed
+"Inspectors, testers, sorters, samplers, and weighers",Production,Occupation,2024,1034.0,831.0,19.6,Yes,Not listed,Not listed
+"Inspectors, testers, sorters, samplers, and weighers",Production,Occupation,2025,1090.0,955.0,12.4,Yes,Not listed,Not listed
+Packaging machine operators,Production,Occupation,2023,752.0,698.0,7.2,Yes,10 largest,Not listed
+Packaging machine operators,Production,Occupation,2024,782.0,703.0,10.1,Yes,10 largest,Not listed
+Packaging machine operators,Production,Occupation,2025,902.0,690.0,23.5,Yes,10 largest,Not listed
+Other production workers,Production,Occupation,2023,893.0,771.0,13.7,Yes,Not listed,Not listed
+Other production workers,Production,Occupation,2024,921.0,763.0,17.2,Yes,Not listed,Not listed
+Other production workers,Production,Occupation,2025,967.0,787.0,18.6,Yes,Not listed,Not listed
+Transportation and material moving occupations,Transportation & material moving,Occupation group,2023,897.0,694.0,22.6,Yes,Not listed,Not listed
+Transportation and material moving occupations,Transportation & material moving,Occupation group,2024,910.0,723.0,20.5,Yes,Not listed,Not listed
+Transportation and material moving occupations,Transportation & material moving,Occupation group,2025,940.0,754.0,19.8,Yes,Not listed,Not listed
+Supervisors of transportation and material moving workers,Transportation & material moving,Occupation,2023,1127.0,791.0,29.8,No,Not listed,Not listed
+Supervisors of transportation and material moving workers,Transportation & material moving,Occupation,2024,1276.0,902.0,29.3,No,Not listed,Not listed
+Supervisors of transportation and material moving workers,Transportation & material moving,Occupation,2025,1277.0,916.0,28.3,No,Not listed,Not listed
+"Bus drivers, school",Transportation & material moving,Occupation,2025,958.0,871.0,9.1,No,Not listed,Not listed
+"Bus drivers, transit and intercity",Transportation & material moving,Occupation,2023,979.0,811.0,17.2,No,Not listed,Not listed
+"Bus drivers, transit and intercity",Transportation & material moving,Occupation,2024,1001.0,821.0,18.0,No,Not listed,Not listed
+"Bus drivers, transit and intercity",Transportation & material moving,Occupation,2025,1048.0,856.0,18.3,No,Not listed,Not listed
+Truck & delivery drivers,Transportation & material moving,Occupation,2023,1016.0,734.0,27.8,Yes,10 largest,Not listed
+Truck & delivery drivers,Transportation & material moving,Occupation,2024,1062.0,771.0,27.4,Yes,10 largest,Not listed
+Truck & delivery drivers,Transportation & material moving,Occupation,2025,1076.0,795.0,26.1,Yes,10 largest,Not listed
+Industrial truck and tractor operators,Transportation & material moving,Occupation,2023,812.0,786.0,3.2,No,Not listed,Not listed
+Industrial truck and tractor operators,Transportation & material moving,Occupation,2024,863.0,799.0,7.4,No,Not listed,Not listed
+Cleaners of vehicles and equipment,Transportation & material moving,Occupation,2023,704.0,605.0,14.1,No,Not listed,Not listed
+Cleaners of vehicles and equipment,Transportation & material moving,Occupation,2025,766.0,702.0,8.4,No,Not listed,Not listed
+"Laborers and freight, stock, and material movers, hand",Transportation & material moving,Occupation,2023,801.0,685.0,14.5,Yes,Not listed,Not listed
+"Laborers and freight, stock, and material movers, hand",Transportation & material moving,Occupation,2024,821.0,706.0,14.0,Yes,Not listed,Not listed
+"Laborers and freight, stock, and material movers, hand",Transportation & material moving,Occupation,2025,854.0,732.0,14.3,Yes,Not listed,Not listed
+Hand packers,Transportation & material moving,Occupation,2023,732.0,667.0,8.9,Yes,10 smallest,Not listed
+Hand packers,Transportation & material moving,Occupation,2024,721.0,687.0,4.7,Yes,10 smallest,Not listed
+Hand packers,Transportation & material moving,Occupation,2025,707.0,724.0,-2.4,Yes,10 smallest,Not listed
+Stockers and order fillers,Transportation & material moving,Occupation,2023,730.0,667.0,8.6,Yes,10 smallest,Not listed
+Stockers and order fillers,Transportation & material moving,Occupation,2024,726.0,704.0,3.0,Yes,10 smallest,Not listed
+Stockers and order fillers,Transportation & material moving,Occupation,2025,760.0,716.0,5.8,Yes,10 smallest,Not listed
